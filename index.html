@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ka" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudyMind – საგანმანათლებლო პლატფორმა სტუდენტებისთვის. ისწავლე უფრო ეფექტურად ფსიქოლოგიაზე დაფუძნებული მეთოდებით: Active Recall, Spaced Repetition, Pomodoro და Deep Work.">
+  <title>StudyMind – ისწავლე უფრო ეფექტურად</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- --- Header / Nav --- -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+        <span>StudyMind</span>
+      </a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">მთავარი</a>
+        <a href="#methods" class="nav-link">მეხსიერება</a>
+        <a href="#focus" class="nav-link">ფოკუსი</a>
+        <a href="#motivation" class="nav-link">დროის მართვა</a>
+        <a href="#quiz" class="nav-link">ტესტი</a>
+        <a href="#tips" class="nav-link">რჩევები</a>
+        <a href="#resources" class="nav-link">რესურსები</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">კონტაქტი</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="თემის შეცვლა">
+          <!-- Moon Icon -->
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+          <!-- Sun Icon -->
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+          </svg>
+        </button>
+        
+        <div class="burger" id="burgerMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- Hero Section --- -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text reveal">
+          <div class="hero-badge">მეცნიერება სწავლის შესახებ</div>
+          <h1 class="hero-title">ისწავლე უფრო <span>ეფექტურად</span>, არა უფრო დიდხანს</h1>
+          <p class="hero-desc">გააუმჯობესე აკადემიური მოსწრება ფსიქოლოგიაზე დაფუძნებული მეთოდებით. დაძლიე პროკრასტინაცია, განავითარე მეხსიერება და მართე დრო სწორად.</p>
+          <div class="hero-cta">
+            <a href="#quiz" class="btn btn-primary">გაიარე ტესტი</a>
+            <a href="#methods" class="btn btn-secondary">აღმოაჩინე მეთოდები</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="blob-container">
+            <div class="blob"></div>
+            <div class="hero-card">
+              <div class="hero-card-header">
+                <div class="hero-card-dot"></div>
+                <div class="hero-card-dot"></div>
+                <div class="hero-card-dot"></div>
+              </div>
+              <div class="hero-card-content">
+                <p>სწავლის პროგრესი</p>
+                <h3>დღევანდელი მიზანი</h3>
+                <div class="stat-grid">
+                  <div class="stat-item">
+                    <div class="stat-val">25 წთ</div>
+                    <div class="stat-label">ფოკუსი</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-val">85%</div>
+                    <div class="stat-label">ეფექტურობა</div>
+                  </div>
+                  <div class="stat-item">
+                    <div class="stat-val">4 სესია</div>
+                    <div class="stat-label">პომოდორო</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Memory Section --- -->
+  <section class="methods" id="methods">
+    <div class="container">
+      <h2 class="section-title">მეხსიერების გაუმჯობესება</h2>
+      <p class="section-subtitle">კვლევები ადასტურებს, რომ ინფორმაციის პასიური კითხვა ნაკლებად ეფექტურია. გაეცანი დამახსოვრების მეცნიერულ მიდგომებს.</p>
+      
+      <div class="methods-grid">
+        <!-- Card 1: Active Recall -->
+        <div class="method-card reveal">
+          <div class="method-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364.364l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+            </svg>
+          </div>
+          <h3 class="method-title">აქტიური გახსენება (Active Recall)</h3>
+          <p class="method-desc">მეთოდი გულისხმობს გონებიდან ინფორმაციის აქტიურად ამოღებას და არა კონსპექტების უბრალო კითხვას. ტვინი უკეთ სწავლობს მაშინ, როცა აიძულებ პასუხი გაიხსენოს.</p>
+          <div class="method-steps">
+            <div class="method-step">
+              <span class="step-num">1</span>
+              <p class="step-text"><strong>დახურე წიგნი:</strong> თემის წაკითხვის შემდეგ გვერდზე გადადე მასალა.</p>
+            </div>
+            <div class="method-step">
+              <span class="step-num">2</span>
+              <p class="step-text"><strong>ჰკითხე შენს თავს:</strong> ჩამოაყალიბე მთავარი იდეები საკუთარი სიტყვებით მეხსიერებიდან.</p>
+            </div>
+            <div class="method-step">
+              <span class="step-num">3</span>
+              <p class="step-text"><strong>შეამოწმე შეცდომები:</strong> გახსენი მასალა და შეადარე დამახსოვრებული ინფორმაცია რეალურს.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Spaced Repetition -->
+        <div class="method-card reveal">
+          <div class="method-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="method-title">ინტერვალური განმეორება (Spaced Repetition)</h3>
+          <p class="method-desc">ხელს უშლის „დავიწყების მრუდს“ (Forgetting Curve). მასალის გამეორება ხდება დროთა განმავლობაში მზარდი ინტერვალებით, რაც ინფორმაციას ხანგრძლივ მეხსიერებაში გადაიტანს.</p>
+          <div class="method-steps">
+            <div class="method-step">
+              <span class="step-num">1</span>
+              <p class="step-text"><strong>დღე 1:</strong> ახალი მასალის პირველი გაცნობა და სწავლა.</p>
+            </div>
+            <div class="method-step">
+              <span class="step-num">2</span>
+              <p class="step-text"><strong>გამეორების გეგმა:</strong> გაიმეორე 1 დღის, 3 დღის, 7 დღის და 30 დღის შემდეგ.</p>
+            </div>
+            <div class="method-step">
+              <span class="step-num">3</span>
+              <p class="step-text"><strong>ბარათების (Flashcards) გამოყენება:</strong> გამოიყენე Anki ან ფიზიკური ბარათები ეფექტურობისთვის.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Focus & Concentration Section --- -->
+  <section class="focus" id="focus">
+    <div class="container">
+      <h2 class="section-title">კონცენტრაცია და ფოკუსი</h2>
+      <p class="section-subtitle">თანამედროვე ციფრულ სამყაროში ყურადღების შენარჩუნება რთულია. გამოიყენე ფოკუსის მართვის პრაქტიკული ტექნიკები.</p>
+      
+      <div class="focus-grid">
+        <!-- Interactive Pomodoro Timer -->
+        <div class="timer-box reveal">
+          <div class="timer-modes">
+            <button class="timer-mode-btn active" data-mode="work">სწავლა (25წთ)</button>
+            <button class="timer-mode-btn" data-mode="shortBreak">შესვენება (5წთ)</button>
+            <button class="timer-mode-btn" data-mode="longBreak">დასვენება (15წთ)</button>
+          </div>
+          
+          <div class="timer-display" id="timerDisplay">25:00</div>
+          
+          <div class="timer-controls">
+            <button class="timer-ctrl-btn" id="timerReset" aria-label="ჩამოყრა">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 7.89M9 11l3-3 3 3m-3-3v12" />
+              </svg>
+            </button>
+            <button class="timer-ctrl-btn play-btn" id="timerPlay" aria-label="დაწყება/პაუზა">
+              <svg id="playIcon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              <svg id="pauseIcon" style="display:none;" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+              </svg>
+            </button>
+          </div>
+          
+          <div class="timer-info" id="timerInfo">დროა ფოკუსირებისთვის! გამორთე შეტყობინებები.</div>
+        </div>
+
+        <!-- Deep Work Info -->
+        <div class="focus-content reveal">
+          <h3>ღრმა მუშაობა (Deep Work)</h3>
+          <p class="focus-p">ღრმა მუშაობა არის კოგნიტურად დატვირთული აქტივობა, რომელიც სრულდება სრული ყურადღების კონცენტრაციით, ყურადღების გადამტანი ფაქტორების გარეშე. ეს გეხმარებათ რთული მასალის სწრაფად ათვისებაში.</p>
+          
+          <div class="focus-rules">
+            <div class="focus-rule-item">
+              <div class="rule-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" />
+                </svg>
+              </div>
+              <div class="rule-info">
+                <h4>ნულოვანი ყურადღების გაფანტვა</h4>
+                <p>ტელეფონი სხვა ოთახში დატოვე ან ჩართე Do Not Disturb რეჟიმი. დახურე სოციალური ქსელების ჩანართები.</p>
+              </div>
+            </div>
+
+            <div class="focus-rule-item">
+              <div class="rule-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+                </svg>
+              </div>
+              <div class="rule-info">
+                <h4>კონკრეტული მიზანი</h4>
+                <p>სესიის დაწყებამდე განსაზღვრე ზუსტად რას აკეთებ (მაგ. „დავწერ 3 გვერდს“, „გავარჩევ 2 ამოცანას“).</p>
+              </div>
+            </div>
+
+            <div class="focus-rule-item">
+              <div class="rule-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div class="rule-info">
+                <h4>ენერგიის აღდგენა</h4>
+                <p>ღრმა მუშაობის შემდეგ აუცილებელია ტვინის სრული დასვენება — გაისეირნე ან გააკეთე მსუბუქი გაწელვები.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Motivation & Time Management --- -->
+  <section class="motivation-section" id="motivation">
+    <div class="container">
+      <h2 class="section-title">მოტივაცია და დროის მართვა</h2>
+      <p class="section-subtitle">დროის ეფექტური დაგეგმვა გიცავთ სტრესისა და ბოლო წუთში მეცადინეობისგან. გაეცანით ორგანიზების საუკეთესო ხელსაწყოს.</p>
+      
+      <div class="motivation-grid">
+        <div class="motivation-content reveal">
+          <h3 style="font-size: 2rem; font-weight: 700; margin-bottom: 20px;">ეიზენჰაუერის მატრიცა</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 25px;">ყველა საქმე ერთნაირად მნიშვნელოვანი არ არის. ეიზენჰაუერის მატრიცა გეხმარებათ პრიორიტეტების განსაზღვრაში დავალებების გადაუდებლობისა და მნიშვნელობის მიხედვით დაყოფით.</p>
+          
+          <div style="display: flex; flex-direction: column; gap: 15px; margin-bottom: 30px;">
+            <div style="display: flex; gap: 10px; align-items: flex-start;">
+              <span style="color: var(--primary); font-weight: bold;">✓</span>
+              <p><strong>მნიშვნელოვანი და გადაუდებელი:</strong> შეასრულე დაუყოვნებლივ (მაგ. ხვალინდელი გამოცდა).</p>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: flex-start;">
+              <span style="color: var(--primary); font-weight: bold;">✓</span>
+              <p><strong>მნიშვნელოვანი, მაგრამ არა გადაუდებელი:</strong> დაგეგმე კალენდარში (მაგ. კურსის პროექტი, სპორტი).</p>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: flex-start;">
+              <span style="color: var(--primary); font-weight: bold;">✓</span>
+              <p><strong>არა მნიშვნელოვანი, მაგრამ გადაუდებელი:</strong> გადაეცი სხვას (მაგ. მარტივი იმეილები).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Matrix Visual -->
+        <div class="matrix-container reveal">
+          <div class="matrix-quadrant quadrant-1">
+            <span class="quad-label">კვადრანტი I</span>
+            <div>
+              <h4 class="quad-title">გააკეთე</h4>
+              <p class="quad-desc">მნიშვნელოვანი და სასწრაფო</p>
+            </div>
+          </div>
+          <div class="matrix-quadrant quadrant-2">
+            <span class="quad-label">კვადრანტი II</span>
+            <div>
+              <h4 class="quad-title">დაგეგმე</h4>
+              <p class="quad-desc">მნიშვნელოვანი, არა სასწრაფო</p>
+            </div>
+          </div>
+          <div class="matrix-quadrant quadrant-3">
+            <span class="quad-label">კვადრანტი III</span>
+            <div>
+              <h4 class="quad-title">დელეგირება</h4>
+              <p class="quad-desc">სასწრაფო, არა მნიშვნელოვანი</p>
+            </div>
+          </div>
+          <div class="matrix-quadrant quadrant-4">
+            <span class="quad-label">კვადრანტი IV</span>
+            <div>
+              <h4 class="quad-title">წაშალე</h4>
+              <p class="quad-desc">არა სასწრაფო, არა მნიშვნელოვანი</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Interactive Quiz Section --- -->
+  <section class="quiz-section" id="quiz">
+    <div class="container">
+      <h2 class="section-title">სწავლის სტილის განსაზღვრა</h2>
+      <p class="section-subtitle">ყველა სტუდენტი ინდივიდუალურია. გაიარე VARK მოდელზე დაფუძნებული ტესტი და გაიგე, რომელი სტილი გეხმარება ინფორმაციის საუკეთესოდ ათვისებაში.</p>
+      
+      <div class="quiz-wrapper reveal" id="quizWrapper">
+        <!-- Start Screen -->
+        <div class="quiz-start-screen" id="quizStartScreen">
+          <div class="quiz-result-icon" style="background: rgba(var(--primary-rgb), 0.1); color: var(--primary);">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+          </div>
+          <h3>აღმოაჩინე შენი სწავლის სტილი</h3>
+          <p>ტესტი შედგება 8 პრაქტიკული კითხვისგან. აირჩიე პასუხები, რომლებიც ყველაზე ზუსტად აღწერს შენს ქცევას ყოველდღიურ სასწავლო პროცესში.</p>
+          <button class="btn btn-primary" id="startQuizBtn">ტესტის დაწყება</button>
+        </div>
+
+        <!-- Question Screen Elements (Hydrated by JS) -->
+        <div class="quiz-q-counter" id="quizCounter">კითხვა 1 / 8</div>
+        <div class="quiz-progress-bar" id="quizProgressBar">
+          <div class="quiz-progress-fill" id="quizProgressFill"></div>
+        </div>
+        <h3 class="quiz-question-text" id="quizQuestionText">კითხვის ტექსტი</h3>
+        <div class="quiz-options" id="quizOptions">
+          <!-- Options dynamically rendered by JS -->
+        </div>
+
+        <!-- Result Screen -->
+        <div class="quiz-result-screen" id="quizResultScreen">
+          <div class="quiz-result-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3>შენი სწავლის წამყვანი სტილია:</h3>
+          <div class="result-type-badge" id="resultTypeBadge">ვიზუალური (Visual)</div>
+          <p class="quiz-result-desc" id="resultDesc">აღწერა...</p>
+          
+          <div class="quiz-result-tips">
+            <h4>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364.364l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+              </svg>
+              პერსონალური რეკომენდაციები შენთვის:
+            </h4>
+            <ul id="resultTipsList">
+              <!-- Tips dynamically populated -->
+            </ul>
+          </div>
+          
+          <button class="btn btn-secondary" id="restartQuizBtn">ტესტის თავიდან გავლა</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Study Tips & Recommendations --- -->
+  <section class="tips" id="tips">
+    <div class="container">
+      <h2 class="section-title">სასწავლო რჩევები</h2>
+      <p class="section-subtitle">პატარა ცვლილებებს ყოველდღიურ რუტინაში დიდი შედეგების მოტანა შეუძლია. გაითვალისწინე ეს პრაქტიკული რეკომენდაციები.</p>
+      
+      <div class="tips-grid">
+        <!-- Tip 1 -->
+        <div class="tip-card reveal">
+          <span class="tip-tag">კოგნიტური მეცნიერება</span>
+          <h3>ძილი და მეხსიერება</h3>
+          <p>ძილის დროს ხდება ნასწავლი მასალის კონსოლიდაცია — ტვინი მოკლევადიანი მეხსიერებიდან ინფორმაციას ხანგრძლივში გადაიტანს. გამოცდის წინ ღამის გათენება მკვეთრად აუარესებს შედეგებს.</p>
+        </div>
+        <!-- Tip 2 -->
+        <div class="tip-card reveal">
+          <span class="tip-tag">გარემოს მოწყობა</span>
+          <h3>სამუშაო სივრცე</h3>
+          <p>იმუშავე ყოველთვის ერთსა და იმავე ადგილას (მაგიდასთან). ტვინი ამ სივრცეს დაუკავშირებს ფოკუსს და მუშაობის დაწყება ბევრად უფრო გაგიმარტივდება.</p>
+        </div>
+        <!-- Tip 3 -->
+        <div class="tip-card reveal">
+          <span class="tip-tag">ჯანმრთელობა</span>
+          <h3>ტვინის ჰიდრატაცია</h3>
+          <p>წყლის ნაკლებობა 1-2%-ითაც კი იწვევს ყურადღების დეფიციტს და მეხსიერების გაუარესებას. მეცადინეობისას მაგიდაზე ყოველთვის გედგას წყალი.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Useful Resources Section --- -->
+  <section class="resources" id="resources">
+    <div class="container">
+      <h2 class="section-title">სასარგებლო რესურსები</h2>
+      <p class="section-subtitle">გაიღრმავე ცოდნა სწავლისა და კოგნიტური ფსიქოლოგიის შესახებ წიგნების, სტატიებისა და ვიდეოების მეშვეობით.</p>
+      
+      <div class="resources-grid">
+        <!-- Resource 1: Book -->
+        <div class="resource-card reveal">
+          <div class="resource-media">
+            <span class="resource-badge">წიგნი</span>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <div class="resource-body">
+            <h3>Make It Stick</h3>
+            <p>კოგნიტური ფსიქოლოგიის წამყვანი მკვლევრების წიგნი, რომელიც ამსხვრევს პოპულარულ სასწავლო მითებს და გვთავაზობს რეალურ მეცნიერულ მეთოდებს.</p>
+            <a href="https://www.retrievalpractice.org/make-it-stick" target="_blank" class="resource-link">
+              გაიგე მეტი
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Resource 2: Video -->
+        <div class="resource-card reveal">
+          <div class="resource-media">
+            <span class="resource-badge">ვიდეო</span>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div class="resource-body">
+            <h3>როგორ ვისწავლოთ გამოცდებისთვის</h3>
+            <p>პოპულარული იუთუბერი და ექიმი ალი აბდაალი გვიზიარებს თავის გამოცდილებას კემბრიჯის უნივერსიტეტიდან მეცნიერული მეთოდების შესახებ.</p>
+            <a href="https://www.youtube.com/watch?v=ukLnPbIffxE" target="_blank" class="resource-link">
+              ვიდეოს ყურება
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Resource 3: Article -->
+        <div class="resource-card reveal">
+          <div class="resource-media">
+            <span class="resource-badge">სტატია</span>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v12a2 2 0 01-2 2z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 11h4m-4 4h4m-6-8h6" />
+            </svg>
+          </div>
+          <div class="resource-body">
+            <h3>დავიწყების მრუდის ფენომენი</h3>
+            <p>სტატია დეტალურად აღწერს გერმანელი ფსიქოლოგის, ჰერმან ებინგჰაუსის კვლევას და იმას, თუ როგორ შეგვიძლია ვებრძოლოთ ინფორმაციის სწრაფ დავიწყებას.</p>
+            <a href="https://www.mindtools.com/pages/article/forgetting-curve.htm" target="_blank" class="resource-link">
+              სტატიის კითხვა
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FAQ Accordion Section --- -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 class="section-title">ხშირად დასმული კითხვები</h2>
+      <p class="section-subtitle">გაქვს კითხვები სწავლის მეთოდებზე? გაეცანი ყველაზე გავრცელებულ პასუხებს.</p>
+      
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3 class="faq-question">მუშაობს თუ არა მუსიკის მოსმენა სწავლის პროცესში?</h3>
+            <span class="faq-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </span>
+          </div>
+          <div class="faq-content">
+            <p>კვლევები აჩვენებს, რომ ტექსტის მქონე მუსიკა აქვეითებს კითხვისა და კოგნიტური დამუშავების ეფექტურობას. თუმცა, ინსტრუმენტული მუსიკა, Lo-Fi, კლასიკური მუსიკა ან თეთრი ხმაური (White Noise) ბევრს ეხმარება გარემო ხმების იზოლირებასა და კონცენტრაციის შენარჩუნებაში.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3 class="faq-question">რამდენი ხანი უნდა გაგრძელდეს შესვენება მეცადინეობებს შორის?</h3>
+            <span class="faq-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </span>
+          </div>
+          <div class="faq-content">
+            <p>პომოდოროს სტანდარტული მეთოდით ყოველი 25-წუთიანი სწავლის შემდეგ რეკომენდებულია 5-წუთიანი შესვენება. ყოველი ოთხი სესიის შემდეგ კი — გრძელი, 15-30 წუთიანი დასვენება. მთავარია, შესვენების დროს არ გადატვირთოთ ტვინი სოციალური ქსელებით.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item reveal">
+          <div class="faq-header">
+            <h3 class="faq-question">როგორ ვებრძოლო გამოცდების წინა შფოთვას?</h3>
+            <span class="faq-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </span>
+          </div>
+          <div class="faq-content">
+            <p>შფოთვა ხშირად გამოწვეულია გაურკვევლობით. მოაწყვე გამოცდის სიმულაცია სახლში: ჩართე ტაიმერი და მასალების გამოუყენებლად დაწერე სატესტო ვარიანტი (Active Recall). რაც უფრო მეტად მიაჩვევ ტვინს გახსენებას, მით უფრო თავდაჯერებული იქნები რეალურ გამოცდაზე.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Contact Section --- -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">დაგვიკავშირდი</h2>
+      <p class="section-subtitle">გაქვს კითხვები, იდეები ან გსურს თანამშრომლობა? გამოგვიგზავნე შეტყობინება და ჩვენი გუნდი მალე გიპასუხებს.</p>
+      
+      <div class="contact-grid">
+        <!-- Contact Info Column -->
+        <div class="contact-info reveal">
+          <h3>მოგვწერე შენი აზრი</h3>
+          <p>ჩვენი მიზანია შევქმნათ საუკეთესო ქართული საგანმანათლებლო სივრცე სტუდენტებისთვის. ნებისმიერი უკუკავშირი დაგვეხმარება პლატფორმის გაუმჯობესებაში.</p>
+          
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">ელფოსტა</span>
+                <p class="contact-val">info@studymind.ge</p>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">მდებარეობა</span>
+                <p class="contact-val">თბილისი, საქართველო</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Column -->
+        <div class="contact-form reveal">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="formName" class="form-label">სახელი და გვარი</label>
+              <input type="text" id="formName" class="form-input" placeholder="გიორგი ბერიძე" required>
+              <div class="form-error" id="nameError">გთხოვთ შეიყვანოთ სახელი</div>
+            </div>
+            
+            <div class="form-group">
+              <label for="formEmail" class="form-label">ელფოსტა</label>
+              <input type="email" id="formEmail" class="form-input" placeholder="giorgi@email.com" required>
+              <div class="form-error" id="emailError">გთხოვთ შეიყვანოთ სწორი ელფოსტის მისამართი</div>
+            </div>
+
+            <div class="form-group">
+              <label for="formMsg" class="form-label">შეტყობინება</label>
+              <textarea id="formMsg" class="form-input" placeholder="რითი შეგვიძლია დაგეხმაროთ?" required></textarea>
+              <div class="form-error" id="msgError">შეტყობინების ველი არ უნდა იყოს ცარიელი</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">გაგზავნა</button>
+          </form>
+
+          <!-- Form Success Message -->
+          <div class="form-success-message" id="formSuccessMessage">
+            <div class="form-success-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <h4>შეტყობინება გაგზავნილია!</h4>
+            <p>მადლობა უკუკავშირისთვის. ჩვენი გუნდი მალე დაგიკავშირდებათ.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Footer --- -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3><span>StudyMind</span></h3>
+        <p>საგანმანათლებლო პლატფორმა, რომელიც ეხმარება სტუდენტებს სწავლის ხარისხის გაუმჯობესებასა და აკადემიური წარმატების მიღწევაში.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>სწრაფი ბმულები</h4>
+        <ul class="footer-links-list">
+          <li><a href="#hero">მთავარი</a></li>
+          <li><a href="#methods">მეხსიერების მეთოდები</a></li>
+          <li><a href="#focus">კონცენტრაცია და ტაიმერი</a></li>
+          <li><a href="#quiz">სწავლის სტილის ტესტი</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>სოციალური ქსელები</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 StudyMind. ყველა უფლება დაცულია. დამზადებულია სიყვარულით საქართველოში.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
